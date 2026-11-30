@@ -1,5 +1,7 @@
 # TinyMWAMNet
 
+![Project overview: shifted wildfire scenes and the accuracy drop under distribution shift](assets/cover.png)
+
 Code for the article **"Lossless In-Domain, Lossy under Shift: Post-Training Quantization Can Make Tiny Machine Learning Wildfire Detectors Miss Fires"** by Ashhar Hussain (Department of Computer Science and Information Technology, University of Kotli, Pakistan), submitted to *Engineering Applications of Artificial Intelligence* (Elsevier).
 
 The study distils the MWAMNet wildfire-detection ensemble into microcontroller-sized students (TinyMWAMNet), converts them to 8-bit integers (INT8) by post-training quantization (PTQ) and quantization-aware training (QAT), and evaluates every model in-domain and on two shifted datasets.
